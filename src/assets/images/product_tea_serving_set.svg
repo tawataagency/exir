@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F6F5"/>
+  <ellipse cx="200" cy="240" rx="135" ry="16" fill="#D9E2DF"/>
+  <!-- Bamboo Serving Tray -->
+  <rect x="74" y="202" width="252" height="24" rx="10" fill="#C89B6E"/>
+  <rect x="82" y="196" width="236" height="12" rx="6" fill="#DFB88C"/>
+  <!-- Porcelain Teapot -->
+  <path d="M114 146C114 122 134 106 160 106C186 106 206 122 206 146C206 174 188 196 160 196C132 196 114 174 114 146Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <path d="M204 134L228 122C232 120 236 124 234 129L206 154" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M116 130C96 130 90 144 92 158C94 170 104 176 118 176" stroke="#0A7D56" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="160" cy="108" rx="28" ry="8" fill="#E2E8F0"/>
+  <circle cx="160" cy="96" r="7" fill="#0A7D56"/>
+  <!-- Two Ceramic Tea Cups -->
+  <path d="M236 156H282L277 192C276 195 273 196 270 196H248C245 196 242 195 241 192L236 156Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="234" y="152" width="50" height="6" rx="3" fill="#AEF2CE"/>
+  <path d="M281 164H290C294 164 297 168 297 173C297 178 294 182 290 182H279" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+</svg>

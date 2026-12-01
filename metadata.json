@@ -1,0 +1,8 @@
+{
+  "name": "اکسیر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی اکسیر— لوازم اشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

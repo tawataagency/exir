@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F6F5"/>
+  <ellipse cx="200" cy="244" rx="95" ry="14" fill="#D9E2DF"/>
+  <!-- Rotating Base & Central Pillar -->
+  <rect x="132" y="224" width="136" height="16" rx="8" fill="#0B213F"/>
+  <rect x="192" y="66" width="16" height="160" rx="8" fill="#94A3B8"/>
+  <circle cx="200" cy="64" r="12" fill="#0B213F"/>
+  <!-- Row 1 Glass Jars -->
+  <rect x="120" y="96" width="52" height="58" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="126" y="114" width="40" height="34" rx="5" fill="#D97706" opacity="0.85"/>
+  <rect x="118" y="88" width="56" height="12" rx="4" fill="#0B213F"/>
+  <rect x="228" y="96" width="52" height="58" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="234" y="118" width="40" height="30" rx="5" fill="#B91C1C" opacity="0.85"/>
+  <rect x="226" y="88" width="56" height="12" rx="4" fill="#0B213F"/>
+  <!-- Row 2 Glass Jars -->
+  <rect x="120" y="164" width="52" height="54" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="126" y="180" width="40" height="32" rx="5" fill="#15803D" opacity="0.85"/>
+  <rect x="118" y="156" width="56" height="12" rx="4" fill="#0B213F"/>
+  <rect x="228" y="164" width="52" height="54" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="234" y="182" width="40" height="30" rx="5" fill="#CA8A04" opacity="0.85"/>
+  <rect x="226" y="156" width="56" height="12" rx="4" fill="#0B213F"/>
+</svg>
